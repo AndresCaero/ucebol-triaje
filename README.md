@@ -2,7 +2,7 @@
 
 Sistema de triaje de la Clínica UCEBOL que reemplaza el módulo del proveedor: llegada, signos vitales, prioridad de 5 niveles con escala configurable, cola de emergencias con tiempos objetivo, destino del paciente (incluido el pase a internación) y triaje de consulta externa.
 
-**Estado:** planificado. Todavía no hay código; el plan está listo para la fase 1.
+**Estado:** archivado (solo lectura). Se cerró en la etapa de plan: tiene el PRD y las decisiones de arquitectura, pero no tiene código.
 
 ## Documentos
 
